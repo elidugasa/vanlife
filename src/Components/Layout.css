@@ -1,0 +1,27 @@
+header nav {
+  display: flex;
+  gap: 20px;
+}
+
+header nav a {
+  text-decoration: none;
+  color: #161616;
+  font-weight: 500;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+/* Hover effect */
+header nav a:hover {
+  color: #020202 !important;
+  transform: scale(1.05);
+  text-decoration: underline;
+    font-weight: bold !important;
+
+
+}
+
+/* Active NavLink (React Router adds this automatically) */
+header nav a.active {
+  color: #161616;
+  font-weight: bold;
+}

@@ -1,7 +1,7 @@
 
 import backimag from "../assets/images/backimg.jpg";
 import { Link } from "react-router-dom";
-
+import '../Server.js';
 
 export default function About(){
   return (
