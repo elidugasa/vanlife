@@ -2,6 +2,7 @@ import React from "react";
 import {useOutletContext} from "react-router-dom"
 export default function HostVanInfo(){
      const {vansHostDetail} = useOutletContext();
+    
     return(<>   
       
     

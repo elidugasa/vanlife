@@ -22,7 +22,7 @@ export default function VansHosts() {
 
     const hostVansEls = hostVans.map(van => (
         <Link
-            to={`/Hosts/vans/${van.id}`}
+            to={van.id}
             key={van.id}
             className="host-van-link-wrapper"
         >

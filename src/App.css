@@ -43,8 +43,14 @@ body {
 header {
     height: 110px;
     display: flex;
+    
     align-items: center;
     padding-block: 10px;
+}
+header nav {
+    display: flex;
+    gap: 20px;
+    margin-left: auto;
 }
 
 header .site-logo {
@@ -193,6 +199,14 @@ header a:hover {
   overflow: hidden;
   transition: transform 0.2s, box-shadow 0.2s;
 }
+.vans-title {
+  text-align: start;
+  font-size: 2rem;
+  margin-left: 2.5rem;
+  color: #111827;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
 
 .van-tile:hover {
   transform: translateY(-4px);
@@ -230,6 +244,14 @@ header a:hover {
   font-size: 0.85rem;
   text-transform: capitalize;
   font-weight: 500;
+  cursor: pointer;
+  align-items: center;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  
+}
+.van-list-filter-buttons{
+  text-align: center;
+  margin: 2rem;
 }
 
 .van-type.simple {
@@ -360,4 +382,19 @@ nav a:hover {
 
 .footer p {
   margin: 0;
+}
+.van-type.simple.selected {
+  background-color: #f59e0b;
+  color: #fff;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.4);
+}
+.van-type.rugged.selected {
+  background-color: hsl(160, 84%, 49%);
+  color: #fff;
+  box-shadow: 5px 3px 10px rgba(0, 0, 0, 0.4);
+}
+.van-type.luxury.selected {
+  background-color: #8b5cf6;
+  color: #fff;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.4);
 }

@@ -1,19 +1,29 @@
 import React from "react";
 
-import {useParams} from "react-router-dom"
+import {useParams, Link, useLocation} from "react-router-dom"
 
 
 export default function VanDetail(){
     const [van, setVan] = React.useState (null)
     const params = useParams()
+    const location = useLocation()
     React.useEffect(() => {
         fetch(`/api/vans/${params.id}`)
         .then(res => res.json()) 
         .then(data =>{  console.log("Fetched data:", data)
              setVan(data.vans)})
-    },[params.id])                                                                                            
+    },[params.id])       
+    const search = location.state?.search || ""   
+    const type = location.state?.type || "all"                                                                                 
     return(
+    <>
+         <Link to={`..?${search}`}
+            
+
+               style={{margin:"2rem", display:"inline-block",alignContent:"start",justifyContent:"start" ,alignContent:"center"}}
+        relative="path"> ⟵ Back to {type} vans </Link>
         <div className="van-Detail-Container">
+          
             {van ? (
                 <div className="van-detail">
                     <img src={van.imageUrl} />
@@ -27,5 +37,6 @@ export default function VanDetail(){
             
            
         </div>
+        </>
     )
 }

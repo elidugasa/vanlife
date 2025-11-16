@@ -28,9 +28,9 @@ createServer({
         })
 
         this.get("/host/vans", (schema, request) => {
-            // ✅ FIX: Return the models array, not the Collection object
+            //  FIX: Return the models array, not the Collection object
             const hostVans = schema.vans.where({ hostId: "123" })
-            return { vans: hostVans.models }  // This returns {vans: [...]}
+            return { vans: hostVans.models }  
         })
 
         this.get("/host/vans/:id", (schema, request) => {

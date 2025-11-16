@@ -15,6 +15,7 @@ import HostVansDetail from './pages/Hosts/HostVansDetail.jsx'
 import HostVanInfo from './pages/Hosts/HostVanInfo.jsx'
 import HostVanPricing from './pages/Hosts/HostVanPricing.jsx'
 import  HostVanPhoto from './pages/Hosts/HostVanPhoto.jsx'
+import PageNotFound from './pages/PageNotFound.jsx'
 
 
 
@@ -45,6 +46,7 @@ function App() {
               <Route path="photo" element = {<HostVanPhoto/>}/>
       </Route>
       </Route>
+      <Route path="*" element={<PageNotFound/>}/>
 
 </Route>   
       </Routes>

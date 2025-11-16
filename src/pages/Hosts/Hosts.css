@@ -181,3 +181,12 @@
   color: #2563eb; /* blue accent */
   font-size: 1.1rem;
 } 
+.van-type.clear {
+  all: unset;
+}
+.van-type.clear{
+  background-color: transparent;
+  color: #1E293B;
+  text-decoration: underline;
+}
+
